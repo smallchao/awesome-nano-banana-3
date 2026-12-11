@@ -1,0 +1,67 @@
+name: 🍌 Submit a Nano Banana 3 Showcase
+description: Share a high-quality Nano Banana 3 prompt, workflow, layered SVG, or open-source tool!
+title: "[Showcase] "
+labels: ["showcase", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to **Awesome Nano Banana 3**! Fill out the details below so we can feature your work with full credit.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which section does this case fit best?
+      options:
+        - "🧩 Layer Decomposition & Live2D"
+        - "✒️ Layered Editable SVG & Typography"
+        - "💎 Native RGBA Alpha & Game/UI Assets"
+        - "🛍️ E-Commerce & Product Photography"
+        - "✂️ Precise Local Editing & Inpainting"
+        - "📖 Character Consistency & Comic Storyboards (@style)"
+        - "🚀 8K Master Upscaling & Relighting"
+        - "🛠️ Open-Source Tool / SDK / Workflow"
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Case Title
+      placeholder: "e.g., 4-Layer Cyberpunk Ramen Stall for Live2D / Parallax"
+    validations:
+      required: true
+
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Exact Prompt (or Tool Description)
+      description: Paste the exact Nano Banana 3 prompt or workflow instructions.
+      placeholder: "Decompose this scene into 4 full-canvas RGBA layers..."
+    validations:
+      required: true
+
+  - type: input
+    id: settings
+    attributes:
+      label: Model Settings & Parameters
+      placeholder: "e.g., model=gemini-nano-banana-3, task=SVG_LAYERING, aspect_ratio=16:9, image_size=2K"
+    validations:
+      required: false
+
+  - type: textarea
+    id: preview
+    attributes:
+      label: Preview Image / Demo Link
+      description: Drag and drop your generated image here, or paste a link to the live demo / X post / GitHub repo.
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Author Credit (GitHub / X / Website)
+      placeholder: "e.g., @yourhandle (https://github.com/yourhandle)"
+    validations:
+      required: true
