@@ -2,12 +2,15 @@
   "model": "gemini-nano-banana-3",
   "repository": "https://github.com/smallchao/awesome-nano-banana-3",
   "updated_at": "2026-12-11",
+  "total_cases": 54,
+  "categories": 9,
   "cases": [
     {
       "id": "nb3-01",
-      "category": "Layer Decomposition & Live2D",
+      "category": "Layer Decomposition & Live2D Rigging",
+      "category_cn": "图层分解与 Live2D 拆分",
       "title": "4-Layer Cyberpunk Ramen Stall Decomposition",
-      "preview": "assets/cases/01-layer-decomposition.jpg",
+      "title_cn": "4 层赛博朋克霓虹拉面摊图层分解",
       "settings": {
         "mode": "Layer Decomposition",
         "aspect_ratio": "16:9",
@@ -15,12 +18,21 @@
         "thinking_level": "HIGH"
       },
       "prompt": "Decompose this cyberpunk anime street ramen stall illustration into 4 separate full-canvas raster layers in back-to-front order, preserving exact canvas dimensions and pixel alignment across all layers:\n- Layer 0: Opaque, cleanly inpainted rainy neon Tokyo alley background plate with all foreground subjects removed.\n- Layer 1: Full-canvas transparent RGBA PNG isolating only the glowing wooden ramen cart.\n- Layer 2: Full-canvas transparent RGBA PNG isolating only the anime chef character.\n- Layer 3: Full-canvas transparent RGBA PNG isolating only the steaming ramen bowl and hanging neon sign.\nReturn each layer as a separate image in order from Layer 0 to Layer 3.",
-      "tags": ["layer-decomposition", "rgba", "parallax", "inpainting"]
+      "tags": [
+        "layer-decomposition",
+        "rgba",
+        "parallax",
+        "inpainting"
+      ],
+      "preview": "assets/cases/01-layer-decomposition.jpg",
+      "script": "examples/layer_decomposition.py"
     },
     {
       "id": "nb3-02",
-      "category": "Layer Decomposition & Live2D",
+      "category": "Layer Decomposition & Live2D Rigging",
+      "category_cn": "图层分解与 Live2D 拆分",
       "title": "Live2D VTuber Character Rigging Parts Split",
+      "title_cn": "Live2D 虚拟主播立绘 5 层自动拆件",
       "settings": {
         "mode": "Layer Decomposition",
         "aspect_ratio": "3:4",
@@ -28,13 +40,96 @@
         "style": "@style anime_game_v2"
       },
       "prompt": "Generate a front-facing bust-up anime VTuber character in @style anime_game_v2 and decompose into 5 pixel-registered transparent RGBA layers ready for Live2D rigging: Layer 0 back hair, Layer 1 torso and jacket, Layer 2 face base without eyes/mouth, Layer 3 separated left/right eyes with clean sclera and iris, Layer 4 front bangs and accessories. Ensure clean anti-aliased alpha edges and zero background bleed.",
-      "tags": ["live2d", "vtuber", "character-rigging", "layer-decomposition"]
+      "tags": [
+        "live2d",
+        "vtuber",
+        "character-rigging",
+        "layer-decomposition"
+      ]
     },
     {
       "id": "nb3-03",
-      "category": "Layered Editable SVG & Typography",
+      "category": "Layer Decomposition & Live2D Rigging",
+      "category_cn": "图层分解与 Live2D 拆分",
+      "title": "2.5D Web Hero Parallax Landscape Layers",
+      "title_cn": "2.5D 网页视差滚动风景分层素材",
+      "settings": {
+        "mode": "Layer Decomposition",
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Create a misty twilight mountain valley illustration and decompose it into 5 full-canvas parallax layers for web scroll animation: Layer 0 starry twilight sky gradient, Layer 1 distant snow-capped mountain range, Layer 2 mid-ground pine forest ridge with mist, Layer 3 wooden suspension bridge and hiker silhouette, Layer 4 foreground silhouetted pine branches framing the edges. Inpaint all occluded mountain and sky regions cleanly.",
+      "tags": [
+        "parallax",
+        "web-design",
+        "landscape",
+        "layer-decomposition"
+      ]
+    },
+    {
+      "id": "nb3-04",
+      "category": "Layer Decomposition & Live2D Rigging",
+      "category_cn": "图层分解与 Live2D 拆分",
+      "title": "Children's Storybook Depth-Separated Pop-Up Scene",
+      "title_cn": "儿童绘本立体书景深分层插画",
+      "settings": {
+        "mode": "Layer Decomposition",
+        "aspect_ratio": "4:3",
+        "image_size": "2K",
+        "style": "@style watercolor_storybook"
+      },
+      "prompt": "Illustrate a cozy woodland fox reading by a mushroom lantern in @style watercolor_storybook and output 4 pixel-aligned layers: Layer 0 watercolor forest clearing backdrop, Layer 1 mossy tree trunk and glowing mushroom, Layer 2 the reading fox character with open book, Layer 3 floating fireflies and foreground ferns. Preserve soft watercolor paper texture across every transparent RGBA layer.",
+      "tags": [
+        "storybook",
+        "watercolor",
+        "children-book",
+        "layer-decomposition"
+      ]
+    },
+    {
+      "id": "nb3-05",
+      "category": "Layer Decomposition & Live2D Rigging",
+      "category_cn": "图层分解与 Live2D 拆分",
+      "title": "Anime Battle VFX & Character Motion Separation",
+      "title_cn": "二次元战斗特效与角色前景分离",
+      "settings": {
+        "mode": "Layer Decomposition",
+        "aspect_ratio": "16:9",
+        "image_size": "2K"
+      },
+      "prompt": "Decompose this dynamic anime sword-slash action scene into 4 layers for After Effects compositing: Layer 0 ruined stone arena background fully inpainted, Layer 1 atmospheric dust and debris behind the fighter, Layer 2 the swordsman character isolated with crisp alpha edges, Layer 3 glowing cyan lightning slash arc and foreground sparks on pure transparent RGBA.",
+      "tags": [
+        "vfx",
+        "anime",
+        "after-effects",
+        "compositing"
+      ]
+    },
+    {
+      "id": "nb3-06",
+      "category": "Layer Decomposition & Live2D Rigging",
+      "category_cn": "图层分解与 Live2D 拆分",
+      "title": "Isometric Smart-Home Cutaway Floor-by-Floor Layers",
+      "title_cn": "等距智能家居剖面图逐层拆分",
+      "settings": {
+        "mode": "Layer Decomposition",
+        "aspect_ratio": "1:1",
+        "image_size": "4K"
+      },
+      "prompt": "Generate an isometric architectural cutaway of a modern two-story smart home and split into 4 pixel-aligned layers: Layer 0 isometric garden ground plot, Layer 1 ground-floor living room and kitchen interior, Layer 2 second-floor studio and bedroom, Layer 3 solar-panel glass roof and floating IoT sensor icons. Each upper layer must sit cleanly over the lower layers with transparent RGBA background.",
+      "tags": [
+        "isometric",
+        "architecture",
+        "cutaway",
+        "layer-decomposition"
+      ]
+    },
+    {
+      "id": "nb3-07",
+      "category": "Layered Editable SVG & Live Typography",
+      "category_cn": "分层可编辑 SVG 与实时文字",
       "title": "Swiss Tech Conference Poster with Live <text> Nodes",
-      "preview": "assets/cases/02-editable-svg-poster.jpg",
+      "title_cn": "瑞士国际主义科技大会可编辑 SVG 海报",
       "settings": {
         "task": "SVG_LAYERING",
         "aspect_ratio": "16:9",
@@ -42,25 +137,117 @@
         "output_mime": "image/svg+xml"
       },
       "prompt": "Generate a self-contained layered SVG design for a modern Swiss-style tech conference poster. Include a structured <g> group for the Bauhaus geometric background in matte charcoal, electric cyan (#00E5FF), and banana-gold (#FFD84D), a distinct vector emblem group, and live un-rasterized <text> nodes for the headline 'FUTURE HORIZONS 2026' and sub-headline 'THE ERA OF LAYERED AI'. Keep all typography editable in Figma and Illustrator.",
-      "tags": ["svg", "editable-text", "poster", "graphic-design"]
+      "tags": [
+        "svg",
+        "editable-text",
+        "poster",
+        "graphic-design"
+      ],
+      "preview": "assets/cases/02-editable-svg-poster.jpg",
+      "script": "examples/svg_layering.py"
     },
     {
-      "id": "nb3-04",
-      "category": "Layered Editable SVG & Typography",
-      "title": "Brand Pitch Deck Hero Slide & Curved Packaging Label",
+      "id": "nb3-08",
+      "category": "Layered Editable SVG & Live Typography",
+      "category_cn": "分层可编辑 SVG 与实时文字",
+      "title": "Specialty Coffee Brand Banner with HEX Palette Lock",
+      "title_cn": "精品咖啡品牌横幅 + HEX 品牌色锁定",
       "settings": {
         "task": "SVG_LAYERING",
         "aspect_ratio": "16:9",
         "image_size": "2K"
       },
       "prompt": "Create a minimalist specialty coffee brand promotional banner as an editable layered SVG. Preserve live <text> elements for 'ARTISAN ROAST' and 'Single Origin Espresso · Kyoto' while maintaining scene-aware soft drop shadows and subtle warm paper grain in a separate <g> background group. Brand palette: #1A1412, #D4A373, #FAF6F0.",
-      "tags": ["svg", "branding", "typography", "hex-palette"]
+      "tags": [
+        "svg",
+        "branding",
+        "typography",
+        "hex-palette"
+      ],
+      "script": "examples/svg_layering.ts"
     },
     {
-      "id": "nb3-05",
+      "id": "nb3-09",
+      "category": "Layered Editable SVG & Live Typography",
+      "category_cn": "分层可编辑 SVG 与实时文字",
+      "title": "Series-A SaaS Pitch Deck Hero Slide (Editable SVG)",
+      "title_cn": "SaaS 融资路演 PPT 首页（可编辑矢量）",
+      "settings": {
+        "task": "SVG_LAYERING",
+        "aspect_ratio": "16:9",
+        "image_size": "2K"
+      },
+      "prompt": "Generate a clean executive pitch-deck title slide as a layered SVG. Group 1: deep midnight-blue subtle mesh background (#0B1120). Group 2: sleek abstract ascending data-curve vector graphic in #38BDF8 and #818CF8. Group 3: live editable <text> nodes for title 'HYPERFLOW AI', subtitle 'Autonomous Revenue Operations · Series A', and footer 'CONFIDENTIAL · Q4 2026'.",
+      "tags": [
+        "pitch-deck",
+        "slides",
+        "svg",
+        "saas"
+      ]
+    },
+    {
+      "id": "nb3-10",
+      "category": "Layered Editable SVG & Live Typography",
+      "category_cn": "分层可编辑 SVG 与实时文字",
+      "title": "Curved Craft-Beer Bottle Label with Scene-Aware Lighting",
+      "title_cn": "曲面精酿啤酒瓶贴（保留光影与实时文字）",
+      "settings": {
+        "task": "SVG_LAYERING",
+        "aspect_ratio": "3:4",
+        "image_size": "2K"
+      },
+      "prompt": "Design a craft IPA bottle label wrapped naturally around an amber glass bottle, exporting a layered SVG where the brand title 'SOLAR HOPS IPA' and 'ABV 6.8% · SMALL BATCH' remain live editable <text> paths while preserving realistic cylindrical curvature, subtle condensation reflections, and ambient studio shadow layers.",
+      "tags": [
+        "packaging",
+        "curved-text",
+        "svg",
+        "branding"
+      ]
+    },
+    {
+      "id": "nb3-11",
+      "category": "Layered Editable SVG & Live Typography",
+      "category_cn": "分层可编辑 SVG 与实时文字",
+      "title": "Developer Changelog & Product Launch Social Card",
+      "title_cn": "开源项目发版社交分享卡片（OpenGraph）",
+      "settings": {
+        "task": "SVG_LAYERING",
+        "aspect_ratio": "16:9",
+        "image_size": "2K"
+      },
+      "prompt": "Create a GitHub OpenGraph social preview card (1280x640 aspect) as a layered editable SVG for an open-source release. Include a dark terminal-grid <g> background, glowing accent pill badge, vector logo mark, and live <text> nodes for 'v3.0 RELEASE', 'Zero-Config Edge Runtime', and 'github.com/your-org/project'.",
+      "tags": [
+        "opengraph",
+        "social-card",
+        "developer-marketing",
+        "svg"
+      ]
+    },
+    {
+      "id": "nb3-12",
+      "category": "Layered Editable SVG & Live Typography",
+      "category_cn": "分层可编辑 SVG 与实时文字",
+      "title": "Retro Vinyl Jazz Album Sleeve with Editable Tracklist",
+      "title_cn": "复古爵士黑胶唱片封面（可改文字图层）",
+      "settings": {
+        "task": "SVG_LAYERING",
+        "aspect_ratio": "1:1",
+        "image_size": "2K"
+      },
+      "prompt": "Generate a 1960s Blue Note-inspired mid-century modern jazz vinyl album cover as a layered SVG. Separate <g> groups for textured off-white sleeve paper, bold duotone teal-and-ochre geometric saxophone motif, and live <text> nodes for 'MIDNIGHT QUARTET', 'LIVE AT BLUE HARBOR', and musician credits.",
+      "tags": [
+        "album-cover",
+        "mid-century",
+        "retro",
+        "svg"
+      ]
+    },
+    {
+      "id": "nb3-13",
       "category": "Native Alpha Transparency & Game/UI Assets",
+      "category_cn": "原生 RGBA 透明通道与游戏/UI素材",
       "title": "Isometric 3D RPG Asset Pack (True 4-Channel RGBA)",
-      "preview": "assets/cases/03-alpha-isometric-assets.jpg",
+      "title_cn": "等距 3D 奇幻 RPG 游戏素材包（原生 RGBA）",
       "settings": {
         "mode": "Native Alpha RGBA",
         "aspect_ratio": "1:1",
@@ -68,12 +255,20 @@
         "background": "transparent"
       },
       "prompt": "Generate a stylized 3D isometric fantasy RPG glowing crystal health potion bottle on a native transparent RGBA background. Render physically plausible semi-transparent glass refraction, soft internal bioluminescent glow, and clean alpha edges without any halo or solid backdrop artifacts. Ready for direct Unity / Godot import.",
-      "tags": ["alpha-transparency", "rgba", "game-assets", "isometric"]
+      "tags": [
+        "alpha-transparency",
+        "rgba",
+        "game-assets",
+        "isometric"
+      ],
+      "preview": "assets/cases/03-alpha-isometric-assets.jpg"
     },
     {
-      "id": "nb3-06",
+      "id": "nb3-14",
       "category": "Native Alpha Transparency & Game/UI Assets",
-      "title": "Die-Cut Sticker & Glassmorphic UI Icon Set",
+      "category_cn": "原生 RGBA 透明通道与游戏/UI素材",
+      "title": "Frosted Glassmorphic 3D App Icon Set",
+      "title_cn": "毛玻璃拟态 3D 应用图标资产",
       "settings": {
         "mode": "Native Alpha RGBA",
         "aspect_ratio": "1:1",
@@ -81,109 +276,760 @@
         "style": "@style glassmorphism_ui"
       },
       "prompt": "Create a frosted glassmorphic 3D cloud-sync app icon in @style glassmorphism_ui with native RGBA alpha transparency. Preserve smooth translucent frost opacity, subtle specular rim highlights, and zero background fill for immediate drop-in use on dark and light web interfaces.",
-      "tags": ["ui-icons", "glassmorphism", "transparent-png"]
+      "tags": [
+        "ui-icons",
+        "glassmorphism",
+        "transparent-png"
+      ]
     },
     {
-      "id": "nb3-07",
-      "category": "E-Commerce & Product Photography",
-      "title": "Botanical Serum Studio Hero Shot with Caustics",
-      "preview": "assets/cases/04-ecommerce-product-studio.jpg",
+      "id": "nb3-15",
+      "category": "Native Alpha Transparency & Game/UI Assets",
+      "category_cn": "原生 RGBA 透明通道与游戏/UI素材",
+      "title": "Die-Cut Holographic Kawaii Sticker Pack",
+      "title_cn": "全息镭射模切可爱贴纸素材（白边透明底）",
       "settings": {
-        "mode": "Product Photography / Local Lighting",
+        "mode": "Native Alpha RGBA",
+        "aspect_ratio": "1:1",
+        "image_size": "2K"
+      },
+      "prompt": "Generate a cute Shiba Inu astronaut holding a glowing banana star as a die-cut vinyl sticker with a crisp uniform white border and subtle holographic foil sheen on a 100% transparent RGBA background. Zero drop-shadow bleed outside the sticker edge, ready for print-on-demand cutting.",
+      "tags": [
+        "stickers",
+        "print-on-demand",
+        "kawaii",
+        "rgba"
+      ]
+    },
+    {
+      "id": "nb3-16",
+      "category": "Native Alpha Transparency & Game/UI Assets",
+      "category_cn": "原生 RGBA 透明通道与游戏/UI素材",
+      "title": "Semi-Transparent Crystal & Arcane Smoke VFX Sprite",
+      "title_cn": "半透明魔法烟雾与水晶粒子特效贴图",
+      "settings": {
+        "mode": "Native Alpha RGBA",
+        "aspect_ratio": "1:1",
+        "image_size": "2K"
+      },
+      "prompt": "Render a swirling violet-and-cyan arcane energy vortex with delicate translucent smoke wisps and floating glowing runes on a pure native RGBA transparent background. Ensure smooth alpha-gradient falloff from opaque core to 0% opacity outer wisps for game engine additive/alpha blending.",
+      "tags": [
+        "vfx-sprite",
+        "smoke",
+        "alpha-gradient",
+        "game-dev"
+      ]
+    },
+    {
+      "id": "nb3-17",
+      "category": "Native Alpha Transparency & Game/UI Assets",
+      "category_cn": "原生 RGBA 透明通道与游戏/UI素材",
+      "title": "Minimalist SaaS Empty-State Spot Illustration",
+      "title_cn": "SaaS 产品空状态插画（透明底直插网页）",
+      "settings": {
+        "mode": "Native Alpha RGBA",
+        "aspect_ratio": "4:3",
+        "image_size": "2K",
+        "style": "@style editorial_line_art"
+      },
+      "prompt": "Create a clean Notion/Linear-style editorial spot illustration of a tiny paper airplane flying out of an open folder in @style editorial_line_art, using #0F172A ink lines and #38BDF8 accent fill on a completely transparent RGBA background for seamless light/dark mode web embedding.",
+      "tags": [
+        "saas-ui",
+        "empty-state",
+        "spot-illustration",
+        "rgba"
+      ]
+    },
+    {
+      "id": "nb3-18",
+      "category": "Native Alpha Transparency & Game/UI Assets",
+      "category_cn": "原生 RGBA 透明通道与游戏/UI素材",
+      "title": "Modular 2D Platformer Floating Island Tile",
+      "title_cn": "2D 横版游戏模块化浮空岛屿贴图",
+      "settings": {
+        "mode": "Native Alpha RGBA",
+        "aspect_ratio": "16:9",
+        "image_size": "2K"
+      },
+      "prompt": "Generate a hand-painted Studio Ghibli-inspired floating grassy cliff island with hanging vines, mossy rocks, and a tiny wooden signpost on a native transparent RGBA background. Crisp silhouette edges suitable for direct import into Godot, Unity, or Unreal Paper2D.",
+      "tags": [
+        "2d-game",
+        "platformer",
+        "tileset",
+        "rgba"
+      ]
+    },
+    {
+      "id": "nb3-19",
+      "category": "E-Commerce & Commercial Product Photography",
+      "category_cn": "电商视觉与商业产品摄影",
+      "title": "Botanical Serum Studio Hero Shot with Caustics",
+      "title_cn": "高奢植物精华液电商主图（焦散光影）",
+      "settings": {
         "aspect_ratio": "16:9",
         "image_size": "4K",
         "style": "@style luxury_editorial"
       },
       "prompt": "Transform this reference skincare bottle into an ultra-photorealistic luxury e-commerce hero shot in @style luxury_editorial. Place the frosted-glass botanical serum bottle with brushed gold dropper on a wet travertine stone plinth, surrounded by soft caustic water ripples, warm golden-hour rim lighting, crisp contact shadows, and a delicate eucalyptus leaf shadow. Preserve exact bottle geometry and label typography.",
-      "tags": ["ecommerce", "product-photography", "brand-consistency", "4k"]
+      "tags": [
+        "ecommerce",
+        "product-photography",
+        "brand-consistency",
+        "4k"
+      ],
+      "preview": "assets/cases/04-ecommerce-product-studio.jpg"
     },
     {
-      "id": "nb3-08",
-      "category": "E-Commerce & Product Photography",
+      "id": "nb3-20",
+      "category": "E-Commerce & Commercial Product Photography",
+      "category_cn": "电商视觉与商业产品摄影",
       "title": "Phone Snap to Multi-Angle Catalog Packshot",
+      "title_cn": "手机随手拍秒变棚拍白底商品图",
       "settings": {
         "mode": "Object Segmentation + Upscale",
         "aspect_ratio": "4:5",
         "image_size": "4K"
       },
       "prompt": "Segment the sneaker from the casual phone photo, remove the cluttered room background cleanly, and place it on a seamless studio cyclorama (#F4F4F6) with natural softbox lighting and grounded contact shadow. Maintain 100% stitch, logo, and colorway fidelity.",
-      "tags": ["segmentation", "catalog", "packshot", "ecommerce"]
+      "tags": [
+        "segmentation",
+        "catalog",
+        "packshot",
+        "ecommerce"
+      ]
     },
     {
-      "id": "nb3-09",
+      "id": "nb3-21",
+      "category": "E-Commerce & Commercial Product Photography",
+      "category_cn": "电商视觉与商业产品摄影",
+      "title": "Flagship Smartwatch High-Speed Water Splash Macro",
+      "title_cn": "旗舰智能手表高速水花飞溅微距广告",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Stage this titanium smartwatch floating mid-air surrounded by a frozen high-speed crystal-clear water splash against a moody matte-black studio backdrop. Crisp rim lighting accentuating the brushed titanium bezel, sapphire glass reflections, and glowing OLED watch face with zero text distortion.",
+      "tags": [
+        "watch",
+        "splash-photography",
+        "macro",
+        "tech-ad"
+      ]
+    },
+    {
+      "id": "nb3-22",
+      "category": "E-Commerce & Commercial Product Photography",
+      "category_cn": "电商视觉与商业产品摄影",
+      "title": "Artisan Perfume Dramatic Sunbeam Shadow Play",
+      "title_cn": "沙龙香水极简光影与百叶窗投影大片",
+      "settings": {
+        "aspect_ratio": "4:5",
+        "image_size": "4K",
+        "style": "@style minimalist_studio"
+      },
+      "prompt": "Place the uploaded glass perfume bottle on warm sandstone in @style minimalist_studio. Cast crisp diagonal Mediterranean afternoon sunlight through venetian blinds, creating rich amber liquid refraction caustics across the stone surface while keeping the embossed glass typography razor sharp.",
+      "tags": [
+        "perfume",
+        "shadow-play",
+        "refraction",
+        "luxury"
+      ]
+    },
+    {
+      "id": "nb3-23",
+      "category": "E-Commerce & Commercial Product Photography",
+      "category_cn": "电商视觉与商业产品摄影",
+      "title": "Scandinavian Designer Armchair Living Room Staging",
+      "title_cn": "北欧设计师单人椅实景样板间置入",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Place this bouclé fabric lounge chair into a sunlit Copenhagen loft apartment with pale oak herringbone flooring, limewash plaster walls, a ceramic floor vase, and soft diffused north-window daylight. Match exact fabric weave texture, oak leg proportions, and floor contact shadows.",
+      "tags": [
+        "furniture",
+        "interior-staging",
+        "ecommerce",
+        "scandinavian"
+      ]
+    },
+    {
+      "id": "nb3-24",
+      "category": "E-Commerce & Commercial Product Photography",
+      "category_cn": "电商视觉与商业产品摄影",
+      "title": "Specialty Espresso Pour-Over Lifestyle Flatlay",
+      "title_cn": "手冲精品咖啡品牌生活方式俯拍图",
+      "settings": {
+        "aspect_ratio": "1:1",
+        "image_size": "4K"
+      },
+      "prompt": "Create an editorial overhead flatlay featuring the uploaded kraft coffee bean bag beside a matte-black gooseneck kettle, ceramic dripper with blooming coffee grounds, whole roasted beans, and linen napkin on dark slate. Warm morning side-light, natural film grain, exact bag label preservation.",
+      "tags": [
+        "food-photography",
+        "flatlay",
+        "coffee",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "nb3-25",
       "category": "Precise Local Editing & Inpainting",
-      "title": "Sketch-Annotated Interior Renovation",
+      "category_cn": "精准局部编辑与无痕重绘",
+      "title": "Sketch-Annotated Kitchen Cabinet Renovation",
+      "title_cn": "局部蒙版厨房橱柜软装改造",
       "settings": {
         "mode": "Local Editing / Mask",
         "aspect_ratio": "16:9",
         "image_size": "4K"
       },
       "prompt": "Using the red-masked region only, replace the outdated dark oak kitchen cabinets with matte sage green (#8A9A86) flat-panel cabinetry and brushed brass pulls. Keep the marble countertop, natural window daylight, floor reflections, and every unmasked pixel completely untouched.",
-      "tags": ["local-editing", "inpainting", "architecture", "mask"]
+      "tags": [
+        "local-editing",
+        "inpainting",
+        "architecture",
+        "mask"
+      ]
     },
     {
-      "id": "nb3-10",
+      "id": "nb3-26",
       "category": "Precise Local Editing & Inpainting",
-      "title": "Zero-Drift Virtual Try-On & Fabric Swap",
+      "category_cn": "精准局部编辑与无痕重绘",
+      "title": "Zero-Drift Virtual Try-On & Wool Coat Swap",
+      "title_cn": "零漂移虚拟试穿与羊毛大衣替换",
       "settings": {
         "mode": "Local Editing",
         "aspect_ratio": "3:4",
         "image_size": "2K"
       },
       "prompt": "Swap only the model's outerwear jacket to the uploaded heavyweight charcoal wool trench coat. Preserve exact facial identity, hair strands, hand pose, background street scene, and natural fabric drape shadows matching the overcast ambient lighting.",
-      "tags": ["virtual-try-on", "fashion", "local-editing"]
+      "tags": [
+        "virtual-try-on",
+        "fashion",
+        "local-editing"
+      ]
     },
     {
-      "id": "nb3-11",
-      "category": "Character Consistency & Comic Storyboards (@style)",
-      "title": "4-Panel Cyberpunk Courier Sequential Storyboard",
-      "preview": "assets/cases/05-comic-storyboard-style.jpg",
+      "id": "nb3-27",
+      "category": "Precise Local Editing & Inpainting",
+      "category_cn": "精准局部编辑与无痕重绘",
+      "title": "E-Commerce Batch Colorway & Material Variant Generator",
+      "title_cn": "电商单品多配色与材质批量换色",
       "settings": {
-        "mode": "Multi-Panel Consistency",
+        "mode": "Local Editing",
+        "aspect_ratio": "1:1",
+        "image_size": "4K"
+      },
+      "prompt": "Recolor only the anodized aluminum shell of the headphones to deep forest emerald (#1B4332) with champagne-gold hinge accents, while preserving the exact leather earcup texture, brushed-metal micro-reflections, background lighting, and studio shadow geometry.",
+      "tags": [
+        "colorway",
+        "material-swap",
+        "industrial-design",
+        "ecommerce"
+      ]
+    },
+    {
+      "id": "nb3-28",
+      "category": "Precise Local Editing & Inpainting",
+      "category_cn": "精准局部编辑与无痕重绘",
+      "title": "Day-to-Snowy-Blue-Hour Seasonal Lighting Transform",
+      "title_cn": "建筑实景季节与蓝调雪夜光影转换",
+      "settings": {
+        "mode": "Local Editing / Relighting",
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Keep the exact architectural structure, perspective, and street layout of this café storefront, but transform the midday summer scene into a cozy snowy winter blue-hour evening: add soft snow buildup on awnings, warm 2700K golden light glowing from inside the windows, and wet reflective cobblestones.",
+      "tags": [
+        "relighting",
+        "seasonal-swap",
+        "architecture",
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "nb3-29",
+      "category": "Precise Local Editing & Inpainting",
+      "category_cn": "精准局部编辑与无痕重绘",
+      "title": "Portrait Eyewear & Accessory Precision Placement",
+      "title_cn": "人像眼镜与配饰精准佩戴（保留皮肤纹理）",
+      "settings": {
+        "mode": "Local Editing",
+        "aspect_ratio": "3:4",
+        "image_size": "2K"
+      },
+      "prompt": "Add the uploaded translucent tortoiseshell optical glasses onto the subject's face with accurate nose-bridge contact shadows and subtle window reflections on the lenses. Do not alter the subject's eyes, skin pores, hairstyle, expression, or background bokeh.",
+      "tags": [
+        "eyewear",
+        "portrait-editing",
+        "virtual-try-on"
+      ]
+    },
+    {
+      "id": "nb3-30",
+      "category": "Precise Local Editing & Inpainting",
+      "category_cn": "精准局部编辑与无痕重绘",
+      "title": "Real Estate Decluttering & Virtual Home Staging",
+      "title_cn": "房产空房清理与软装虚拟布置",
+      "settings": {
+        "mode": "Local Editing",
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Remove all moving boxes, tangled cables, and temporary ladders from the floor of this empty living room, cleanly inpaint the oak floorboards, and stage a minimal linen sofa, walnut coffee table, and textured wool rug respecting the exact room perspective and window shadows.",
+      "tags": [
+        "real-estate",
+        "decluttering",
+        "virtual-staging"
+      ]
+    },
+    {
+      "id": "nb3-31",
+      "category": "Character Consistency & Comic Storyboards (@style)",
+      "category_cn": "角色一致性与漫画分镜（@style）",
+      "title": "4-Panel Cyberpunk Courier Sequential Storyboard",
+      "title_cn": "四格赛博朋克信使漫画分镜（@style）",
+      "settings": {
         "aspect_ratio": "16:9",
         "image_size": "4K",
         "style": "@style neon_anime_cel"
       },
       "prompt": "Generate a 4-panel sequential anime comic storyboard in @style neon_anime_cel maintaining strict character consistency for a young female cyberpunk courier (short silver bob hair, yellow techwear jacket, glowing cyan visor): Panel 1 wide shot leaping across neon rooftops; Panel 2 close-up determined expression in rain; Panel 3 over-the-shoulder view holding a holographic package; Panel 4 dramatic low-angle landing on wet asphalt. Clean white gutters.",
-      "tags": ["storyboard", "character-consistency", "comic", "@style"]
+      "tags": [
+        "storyboard",
+        "character-consistency",
+        "comic",
+        "@style"
+      ],
+      "preview": "assets/cases/05-comic-storyboard-style.jpg"
     },
     {
-      "id": "nb3-12",
+      "id": "nb3-32",
       "category": "Character Consistency & Comic Storyboards (@style)",
-      "title": "Brand Mascot Expression & Pose Sheet (6-Way)",
+      "category_cn": "角色一致性与漫画分镜（@style）",
+      "title": "Brand Mascot 6-Way Expression & Pose Sheet",
+      "title_cn": "品牌吉祥物 6 联表情与动作设定表",
       "settings": {
-        "mode": "Character Sheet",
         "aspect_ratio": "16:9",
         "image_size": "4K",
         "style": "@style flat_vector_brand"
       },
       "prompt": "Using the reference mascot character in @style flat_vector_brand, generate a 3x2 pose and expression sheet (happy wave, deep thinking, celebrating with confetti, coding on laptop, surprised, sleeping) on a pure transparent RGBA background. Keep line weight, proportions, and HEX brand colors (#FFD84D, #1E293B) identical across all 6 poses.",
-      "tags": ["mascot", "character-sheet", "brand-identity", "@style"]
+      "tags": [
+        "mascot",
+        "character-sheet",
+        "brand-identity",
+        "@style"
+      ]
     },
     {
-      "id": "nb3-13",
-      "category": "8K Master Upscaling & Relighting",
+      "id": "nb3-33",
+      "category": "Character Consistency & Comic Storyboards (@style)",
+      "category_cn": "角色一致性与漫画分镜（@style）",
+      "title": "RPG Hero 3-View Orthographic Turnaround Sheet",
+      "title_cn": "RPG 游戏主角三视图（正/侧/背）设定稿",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K",
+        "style": "@style fantasy_concept_art"
+      },
+      "prompt": "Create a clean orthographic character turnaround sheet (front view, side profile, back view) in @style fantasy_concept_art for an armored elven ranger wearing an emerald cloak, leather pauldrons, and engraved bow quiver. Include a separate flat color-swatch strip at the bottom and neutral light-gray studio backdrop for 3D modeling reference.",
+      "tags": [
+        "turnaround",
+        "concept-art",
+        "3d-reference",
+        "game-dev"
+      ]
+    },
+    {
+      "id": "nb3-34",
+      "category": "Character Consistency & Comic Storyboards (@style)",
+      "category_cn": "角色一致性与漫画分镜（@style）",
+      "title": "Film Director 6-Frame Noir Cinematography Beat-Board",
+      "title_cn": "电影导演黑色悬疑片 6 格分镜情绪板",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K",
+        "style": "@style neo_noir_cinema"
+      },
+      "prompt": "Generate a 3x2 widescreen cinematic storyboard in @style neo_noir_cinema following the same trench-coated detective through a rainy 1940s train station: (1) establishing wide shot of steam locomotive, (2) low-angle footsteps in puddle, (3) medium shot lighting a match under fedora, (4) extreme close-up of pocket watch, (5) over-the-shoulder silhouette approaching, (6) dramatic high-angle standoff under streetlamp.",
+      "tags": [
+        "film-storyboard",
+        "cinematography",
+        "noir",
+        "pre-vis"
+      ]
+    },
+    {
+      "id": "nb3-35",
+      "category": "Character Consistency & Comic Storyboards (@style)",
+      "category_cn": "角色一致性与漫画分镜（@style）",
+      "title": "Vertical Webtoon Episode Action Sequence",
+      "title_cn": "条漫（Webtoon）竖版动作连贯分镜",
+      "settings": {
+        "aspect_ratio": "9:16",
+        "image_size": "4K",
+        "style": "@style webtoon_flat_color"
+      },
+      "prompt": "Create a 3-beat vertical webtoon scroll strip in @style webtoon_flat_color featuring the reference martial-arts protagonist dodging a flying spear: top panel tense eye close-up with speed lines, middle panel mid-air acrobatic backflip, bottom panel dramatic dust-cloud landing. Leave clean white space for dialogue bubbles.",
+      "tags": [
+        "webtoon",
+        "manga",
+        "vertical-comic",
+        "@style"
+      ]
+    },
+    {
+      "id": "nb3-36",
+      "category": "Character Consistency & Comic Storyboards (@style)",
+      "category_cn": "角色一致性与漫画分镜（@style）",
+      "title": "Children's Picture Book 4-Scene Adventure Continuity",
+      "title_cn": "儿童绘本 4 场景连续故事插画",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K",
+        "style": "@style gouache_storybook"
+      },
+      "prompt": "Illustrate 4 sequential scenes in @style gouache_storybook starring the same little girl in a red raincoat and her tiny yellow duckling: (1) jumping into a garden puddle, (2) sailing a paper boat down a stream, (3) sheltering under a giant sunflower, (4) smiling at a double rainbow. Keep face, raincoat buttons, and duckling size 100% consistent.",
+      "tags": [
+        "picture-book",
+        "gouache",
+        "storytelling",
+        "consistency"
+      ]
+    },
+    {
+      "id": "nb3-37",
+      "category": "8K Master Upscaling & 3D Relighting",
+      "category_cn": "原生 8K 放大与 3D 重打光",
       "title": "8K Norwegian Fjord Cliffside Villa Architectural Master",
-      "preview": "assets/cases/06-8k-cinematic-architecture.jpg",
+      "title_cn": "原生 8K 挪威峡湾悬崖别墅建筑摄影",
       "settings": {
         "mode": "Native 8K Master",
         "aspect_ratio": "16:9",
         "image_size": "8K"
       },
       "prompt": "Create a native 8K architectural photography master of a cantilevered brutalist concrete-and-glass cliffside villa overlooking a misty Norwegian fjord at blue hour. Warm 2700K interior lighting glowing through floor-to-ceiling glass, hyper-detailed wet basalt cliff textures, pine needles, and crystal-clear fjord reflections. Shot on Hasselblad medium format, zero oversharpening.",
-      "tags": ["8k", "upscaling", "architecture", "photorealism"]
+      "tags": [
+        "8k",
+        "upscaling",
+        "architecture",
+        "photorealism"
+      ],
+      "preview": "assets/cases/06-8k-cinematic-architecture.jpg",
+      "script": "examples/upscale_8k.py"
     },
     {
-      "id": "nb3-14",
-      "category": "8K Master Upscaling & Relighting",
-      "title": "Depth + Normal Map Extraction for Interactive 3D Relighting",
+      "id": "nb3-38",
+      "category": "8K Master Upscaling & 3D Relighting",
+      "category_cn": "原生 8K 放大与 3D 重打光",
+      "title": "Depth + Normal + Albedo Map Extraction for 3D Relighting",
+      "title_cn": "深度图 + 法线图 + Albedo 提取（3D 重打光）",
       "settings": {
         "mode": "Multi-Map Output",
         "aspect_ratio": "16:9",
         "image_size": "2K"
       },
       "prompt": "For the uploaded hero scene, generate pixel-aligned auxiliary maps: (1) 16-bit normalized depth map, (2) tangent-space surface normal map, and (3) clean albedo map with specular lighting neutralized, suitable for real-time WebGL 3D orbit and dynamic relighting (e.g., PlayBanana3 pipeline).",
-      "tags": ["depth-map", "normal-map", "3d-relighting", "webgl"]
+      "tags": [
+        "depth-map",
+        "normal-map",
+        "3d-relighting",
+        "webgl"
+      ]
+    },
+    {
+      "id": "nb3-39",
+      "category": "8K Master Upscaling & 3D Relighting",
+      "category_cn": "原生 8K 放大与 3D 重打光",
+      "title": "8K Macro Haute Horlogerie Tourbillon Movement",
+      "title_cn": "原生 8K 顶级机械腕表陀飞轮微距摄影",
+      "settings": {
+        "mode": "Native 8K Master",
+        "aspect_ratio": "16:9",
+        "image_size": "8K"
+      },
+      "prompt": "Ultra-detailed native 8K macro studio photograph of an openworked Swiss mechanical tourbillon watch movement. Capture microscopic Côtes de Genève striping, blued steel screws, ruby jewels, brushed titanium bridges, and crisp specular highlights with shallow focus-stacked clarity.",
+      "tags": [
+        "8k",
+        "macro",
+        "horology",
+        "luxury-print"
+      ]
+    },
+    {
+      "id": "nb3-40",
+      "category": "8K Master Upscaling & 3D Relighting",
+      "category_cn": "原生 8K 放大与 3D 重打光",
+      "title": "8K Golden-Hour Aerial Kyoto Pagoda & Autumn Maples",
+      "title_cn": "原生 8K 京都古塔红叶黄金时刻航拍大片",
+      "settings": {
+        "mode": "Native 8K Master",
+        "aspect_ratio": "16:9",
+        "image_size": "8K"
+      },
+      "prompt": "Native 8K aerial landscape photograph of a five-story wooden Kyoto pagoda emerging from crimson autumn maple foliage at golden hour, soft mountain mist rolling across distant ridges, razor-sharp individual roof tiles and maple leaf clusters, natural Kodak Portra tonal roll-off.",
+      "tags": [
+        "8k",
+        "landscape",
+        "aerial",
+        "print-wall-art"
+      ]
+    },
+    {
+      "id": "nb3-41",
+      "category": "8K Master Upscaling & 3D Relighting",
+      "category_cn": "原生 8K 放大与 3D 重打光",
+      "title": "Vintage 1970s Family Film Photo 8K Restoration",
+      "title_cn": "70 年代老照片无损修复与 8K 高清重制",
+      "settings": {
+        "mode": "Upscale / Restore",
+        "aspect_ratio": "4:3",
+        "image_size": "8K"
+      },
+      "prompt": "Restore this scratched, faded 1970s color print to native 8K archival quality. Remove dust, creases, and chemical color cast while preserving authentic 35mm film grain, natural skin texture, period clothing weave, and 100% original facial identity without plastic AI smoothing.",
+      "tags": [
+        "photo-restoration",
+        "8k",
+        "archival",
+        "upscaling"
+      ]
+    },
+    {
+      "id": "nb3-42",
+      "category": "8K Master Upscaling & 3D Relighting",
+      "category_cn": "原生 8K 放大与 3D 重打光",
+      "title": "Museum-Grade Impasto Oil Painting 8K Brushwork Study",
+      "title_cn": "博物馆级厚涂油画 8K 笔触细节母版",
+      "settings": {
+        "mode": "Native 8K Master",
+        "aspect_ratio": "4:5",
+        "image_size": "8K"
+      },
+      "prompt": "Create a native 8K fine-art reproduction of a dramatic stormy North Sea seascape painted in thick impasto oil on linen canvas. Resolve microscopic bristle ridges, palette-knife paint peaks, subtle craquelure, and raking gallery spotlight highlights across every brushstroke.",
+      "tags": [
+        "8k",
+        "fine-art",
+        "oil-painting",
+        "texture"
+      ]
+    },
+    {
+      "id": "nb3-43",
+      "category": "Brand Identity, Packaging & UI/UX Systems",
+      "category_cn": "品牌视觉、包装设计与 UI/UX 界面",
+      "title": "Complete Startup Brand Identity Board (Bento Layout)",
+      "title_cn": "初创品牌 VI 视觉规范 Bento 展示板",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Design a cohesive Bento-grid brand identity presentation board for an eco-robotics startup named 'VERDANT'. Include: minimalist geometric leaf-circuit logo mark, HEX color palette swatches (#0D2818, #4ADE80, #F8FAFC), typography hierarchy card, embossed business card mockup, and tote bag preview—all aligned on a crisp grid.",
+      "tags": [
+        "brand-identity",
+        "bento-grid",
+        "vi-system",
+        "graphic-design"
+      ]
+    },
+    {
+      "id": "nb3-44",
+      "category": "Brand Identity, Packaging & UI/UX Systems",
+      "category_cn": "品牌视觉、包装设计与 UI/UX 界面",
+      "title": "3D Luxury Ceremonial Matcha Tin Packaging Mockup",
+      "title_cn": "高定宇治抹茶金属罐 3D 包装打样",
+      "settings": {
+        "aspect_ratio": "4:5",
+        "image_size": "4K"
+      },
+      "prompt": "Render a photorealistic 3D packaging mockup of a cylindrical matte forest-green aluminum ceremonial matcha tin with debossed gold foil typography 'UJI FIRST HARVEST' and a minimalist washi-paper seal strip. Studio softbox lighting on pale travertine stone.",
+      "tags": [
+        "packaging",
+        "3d-mockup",
+        "foil-stamping",
+        "branding"
+      ]
+    },
+    {
+      "id": "nb3-45",
+      "category": "Brand Identity, Packaging & UI/UX Systems",
+      "category_cn": "品牌视觉、包装设计与 UI/UX 界面",
+      "title": "Dark-Mode AI Fintech Mobile App UI Showcase",
+      "title_cn": "暗黑模式 AI 金融 App 界面高保真原型",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Showcase 3 sleek iPhone screens floating at subtle isometric angles displaying a dark-mode AI wealth management mobile app UI (#090D16 canvas, emerald #10B981 growth sparklines, glassmorphic portfolio cards, crisp Inter typography, clean bottom tab bar). Razor-sharp legible numbers and labels.",
+      "tags": [
+        "ui-ux",
+        "mobile-app",
+        "fintech",
+        "dark-mode"
+      ]
+    },
+    {
+      "id": "nb3-46",
+      "category": "Brand Identity, Packaging & UI/UX Systems",
+      "category_cn": "品牌视觉、包装设计与 UI/UX 界面",
+      "title": "Architectural Digest-Style Editorial Magazine Cover",
+      "title_cn": "国际建筑美学杂志封面排版（含刊头）",
+      "settings": {
+        "aspect_ratio": "3:4",
+        "image_size": "4K"
+      },
+      "prompt": "Design a luxury architecture magazine cover featuring a sunlit minimalist concrete courtyard house in Kyoto. Bold serif masthead 'MONOLITH' partially layered behind the roofline for depth, crisp cover lines 'THE QUIET CONCRETE ISSUE · WINTER 2026', and minimal barcode corner.",
+      "tags": [
+        "magazine-cover",
+        "editorial",
+        "typography",
+        "depth-layering"
+      ]
+    },
+    {
+      "id": "nb3-47",
+      "category": "Brand Identity, Packaging & UI/UX Systems",
+      "category_cn": "品牌视觉、包装设计与 UI/UX 界面",
+      "title": "Developer Conference Swag & Merch Kit Flatlay",
+      "title_cn": "开发者大会周边物料全家福（工牌/卫衣/贴纸）",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Create a clean overhead studio flatlay of a cohesive tech conference merch kit for 'BANANA CONF 2026': woven black lanyard with holographic speaker badge, heavyweight oversized hoodie folded neatly, matte-black insulated tumbler, and die-cut laptop stickers—all sharing unified #FFD84D and #00E5FF brand graphics.",
+      "tags": [
+        "merch",
+        "event-branding",
+        "flatlay",
+        "conference"
+      ]
+    },
+    {
+      "id": "nb3-48",
+      "category": "Brand Identity, Packaging & UI/UX Systems",
+      "category_cn": "品牌视觉、包装设计与 UI/UX 界面",
+      "title": "Artisanal Bistro Menu Layout with Watercolor Vignettes",
+      "title_cn": "法式小酒馆菜单排版（配手绘水彩插画）",
+      "settings": {
+        "task": "SVG_LAYERING",
+        "aspect_ratio": "3:4",
+        "image_size": "2K"
+      },
+      "prompt": "Design an elegant Parisian bistro dinner menu as a layered editable SVG on textured cotton cream paper (#FAF7F2). Pair classic serif live <text> sections ('ENTRÉES', 'PLATS PRINCIPAUX', 'DESSERTS') with delicate hand-drawn ink-and-watercolor illustrations of oysters, baguette, and wine glass.",
+      "tags": [
+        "menu-design",
+        "editorial",
+        "svg",
+        "hospitality"
+      ]
+    },
+    {
+      "id": "nb3-49",
+      "category": "Science, Education & Technical Diagrams",
+      "category_cn": "科普图解、教育插画与技术架构图",
+      "title": "Exploded Turbofan Jet Engine Engineering Cutaway",
+      "title_cn": "航空涡扇发动机爆炸剖面工程图解",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Create a museum-grade isometric technical cutaway illustration of a modern high-bypass turbofan jet engine on a clean off-white drafting background. Clearly reveal fan blades, low/high-pressure compressors, combustion chamber with subtle thermal gradient, and turbine stages with crisp leader lines and clean legible callout labels.",
+      "tags": [
+        "engineering",
+        "cutaway",
+        "technical-illustration",
+        "education"
+      ]
+    },
+    {
+      "id": "nb3-50",
+      "category": "Science, Education & Technical Diagrams",
+      "category_cn": "科普图解、教育插画与技术架构图",
+      "title": "Editable SVG Multimodal Transformer Architecture Diagram",
+      "title_cn": "可编辑 SVG 多模态大模型架构图",
+      "settings": {
+        "task": "SVG_LAYERING",
+        "aspect_ratio": "16:9",
+        "image_size": "2K"
+      },
+      "prompt": "Generate a publication-quality academic diagram of a Multimodal Vision-Language Transformer architecture as a layered editable SVG. Use color-coded rounded <g> blocks (Vision Encoder #38BDF8, Cross-Attention Fusion #A78BFA, Diffusion Layer Decoder #FBBF24), crisp directional arrows, and live editable <text> labels suitable for NeurIPS / CVPR papers.",
+      "tags": [
+        "architecture-diagram",
+        "academic-paper",
+        "svg",
+        "ai-research"
+      ]
+    },
+    {
+      "id": "nb3-51",
+      "category": "Science, Education & Technical Diagrams",
+      "category_cn": "科普图解、教育插画与技术架构图",
+      "title": "Botanical Field-Guide Plate (Monstera Deliciosa)",
+      "title_cn": "复古博物学植物手绘图鉴（龟背竹解剖）",
+      "settings": {
+        "aspect_ratio": "3:4",
+        "image_size": "4K"
+      },
+      "prompt": "Illustrate a 19th-century scientific botanical field-guide plate of Monstera deliciosa on warm archival parchment. Show the full fenestrated leaf, cross-section of the spadix fruit, aerial root detail, and fine italic Latin binomial annotations in crisp copperplate ink and delicate watercolor wash.",
+      "tags": [
+        "botanical",
+        "scientific-illustration",
+        "vintage",
+        "education"
+      ]
+    },
+    {
+      "id": "nb3-52",
+      "category": "Science, Education & Technical Diagrams",
+      "category_cn": "科普图解、教育插画与技术架构图",
+      "title": "Isometric Cloud Microservices & Edge Architecture Map",
+      "title_cn": "等距云原生微服务与边缘计算架构图",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Create a crisp isometric 3D cloud infrastructure diagram on a dark slate canvas (#0F172A) illustrating Global CDN Edge Nodes -> API Gateway -> Kubernetes Cluster -> Vector Database + Object Storage, connected by glowing cyan data pathways with clean legible service labels.",
+      "tags": [
+        "cloud-architecture",
+        "isometric",
+        "devops",
+        "tech-blog"
+      ]
+    },
+    {
+      "id": "nb3-53",
+      "category": "Science, Education & Technical Diagrams",
+      "category_cn": "科普图解、教育插画与技术架构图",
+      "title": "Medical Textbook Human Heart Anatomical Cross-Section",
+      "title_cn": "医学教材级人类心脏解剖剖面图",
+      "settings": {
+        "aspect_ratio": "4:5",
+        "image_size": "4K"
+      },
+      "prompt": "Render a clean, accurate medical-textbook anatomical cutaway illustration of the human heart showing oxygenated (crimson) and deoxygenated (cobalt) blood flow arrows through the four chambers, aorta, and valves on a pure white background with crisp leader lines and legible anatomical labels.",
+      "tags": [
+        "medical",
+        "anatomy",
+        "textbook",
+        "science"
+      ]
+    },
+    {
+      "id": "nb3-54",
+      "category": "Science, Education & Technical Diagrams",
+      "category_cn": "科普图解、教育插画与技术架构图",
+      "title": "Historical Ancient Roman Bathhouse Architectural Cutaway",
+      "title_cn": "古罗马公共浴场历史建筑剖面复原图",
+      "settings": {
+        "aspect_ratio": "16:9",
+        "image_size": "4K"
+      },
+      "prompt": "Illustrate a richly detailed DK Eyewitness-style historical architectural cutaway of an ancient Roman thermae bathhouse, revealing the underground hypocaust heating furnace, vaulted caldarium steam hall, marble mosaic pools, and tiny period-accurate citizens, with warm sunlit clarity and neat numbered legend callouts.",
+      "tags": [
+        "history",
+        "archaeology",
+        "cutaway",
+        "editorial"
+      ]
     }
   ]
 }
